@@ -1,9 +1,6 @@
 # 🧮 Advanced Calculator – Python GUI Application
-
 An advanced calculator application developed using **Python**, **Tkinter**, and **Object-Oriented Programming**.  
 This project demonstrates GUI development, exception handling, file handling, and real-world application structure.
-
----
 
 ## ✨ Features
 
@@ -21,8 +18,6 @@ This project demonstrates GUI development, exception handling, file handling, an
 - 💾 History saved automatically to a file (`history.txt`)
 - 🖥️ Can be converted into a Windows EXE file
 
----
-
 ## 🛠️ Technologies Used
 
 - Python 3.x
@@ -31,7 +26,12 @@ This project demonstrates GUI development, exception handling, file handling, an
 - File Handling
 - PyInstaller (for EXE conversion)
 
----
+## 📸 Application Preview
 
-## 📂 Project Structure
+> GUI-based calculator with dark mode and history panel.
 
+## 🚀 How to Run the Project
+
+### ▶ Run using Python
+```bash
+python advcalculator.py
